@@ -1,27 +1,20 @@
-# Grey Plugin for Grok Build
+# Grey Plugin for Grok Bot
 
-Connect [Grok Build](https://grok.com) to [Grey](https://grey.app)'s hosted MCP server for Norwegian B2B company intelligence, NOK financials, operating decision-makers, verified work contact reveals, Grey documentation, and HubSpot or Pipedrive sync.
+Connect [Grok Bot](https://grok.com/marketplace) to [Grey](https://grey.app)'s hosted MCP server for Norwegian B2B company intelligence, NOK financials, operating decision-makers, verified work contact reveals, Grey documentation, and HubSpot or Pipedrive sync.
 
-## Install
+## Connect in Grok Bot
 
-Install directly from GitHub:
+Add Grey from the [Grok Plugin Marketplace](https://grok.com/marketplace/plugins), or connect manually in Grok Bot under **Connect apps → Add a custom connector**:
 
-```bash
-grok plugin install greyhq/plugins --trust
-```
+- **Type:** Remote HTTPS (Streamable HTTP)
+- **Server URL:** `https://grey.app/api/mcp`
+- **Authentication:** Browser OAuth 2.1 + PKCE (no API key needed)
 
-Or add the marketplace first:
-
-```bash
-grok plugin marketplace add greyhq/plugins
-grok plugin install grey --trust
-```
-
-On first use, Grok Build opens your browser to sign in with your Grey account via OAuth 2.1 + PKCE and approve access for your organization.
+Sign in with your Grey account and approve access for your organization.
 
 ## What's Included
 
-- **MCP server (`grey`)** — connects to `https://grey.app/api/mcp` over Streamable HTTP with OAuth 2.1 + PKCE (`clientId: "grey-grok-plugin"`).
+- **MCP server (`grey`)** — connects to `https://grey.app/api/mcp` over Streamable HTTP with OAuth 2.1 + PKCE and Client ID Metadata Documents (CIMD).
 - **Skill (`norwegian-company-intelligence`)** — tool routing, NOK financial unit accuracy, AS/ASA coverage limits, and guardrails for billable contact reveals and CRM writes.
 
 ## Requirements
@@ -37,7 +30,7 @@ This plugin runs no local code, hooks, or shell scripts. It connects only to Gre
 - `https://grey.app/.well-known/oauth-protected-resource/api/mcp` — OAuth protected resource metadata
 - `https://grey.app/api/auth/*` — OAuth 2.1 authorization and token endpoints
 
-Authentication uses browser-based OAuth 2.1 with PKCE and a local loopback callback (`http://127.0.0.1:<port>/callback`). No API keys or secrets are stored in this plugin.
+Authentication uses browser-based OAuth 2.1 with PKCE. No API keys or secrets are stored in this plugin.
 
 ## Documentation & Support
 
