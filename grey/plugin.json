@@ -1,0 +1,20 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "grey",
+  "version": "1.0.0",
+  "description": "Search Norwegian AS and ASA companies by what they sell, review filed NOK financials and website tech, find operating decision-makers, reveal verified work contacts, and sync records to HubSpot or Pipedrive.",
+  "author": {
+    "name": "Grey Intelligence AS",
+    "email": "support@grey.app",
+    "url": "https://grey.app"
+  },
+  "homepage": "https://grey.app",
+  "repository": "https://github.com/greyhq/plugins",
+  "license": "MIT",
+  "keywords": [
+    "grey",
+    "greyhq",
+    "norwegian-companies",
+    "brreg"
+  ]
+}

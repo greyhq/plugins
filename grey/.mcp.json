@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "grey": {
+      "type": "http",
+      "url": "https://grey.app/api/mcp",
+      "oauth": {
+        "clientId": "grey-grok-plugin",
+        "scopes": [
+          "offline_access",
+          "mcp:read",
+          "mcp:crm_write"
+        ]
+      }
+    }
+  }
+}

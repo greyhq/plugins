@@ -1,0 +1,35 @@
+{
+  "name": "grey",
+  "description": "Official Grey plugins for Grok Build — Norwegian B2B company intelligence, decision-makers, financials, and CRM sync.",
+  "owner": {
+    "name": "Grey Intelligence AS",
+    "email": "support@grey.app"
+  },
+  "plugins": [
+    {
+      "name": "grey",
+      "version": "1.0.0",
+      "description": "Search 425,000+ active Norwegian AS and ASA companies by what they sell, inspect filed NOK financials and website tech, find operating decision-makers, reveal verified work contacts, and sync records to HubSpot or Pipedrive.",
+      "category": "research",
+      "author": {
+        "name": "Grey Intelligence AS"
+      },
+      "source": {
+        "type": "local",
+        "path": "./grey"
+      },
+      "homepage": "https://grey.app",
+      "keywords": [
+        "grey",
+        "greyhq",
+        "grey.app",
+        "norwegian companies",
+        "brreg"
+      ],
+      "domains": [
+        "grey.app",
+        "docs.grey.app"
+      ]
+    }
+  ]
+}
