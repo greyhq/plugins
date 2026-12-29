@@ -1,0 +1,24 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "app.grey/grey",
+  "title": "Grey",
+  "description": "Search 425,000+ Norwegian companies, NOK financials, tech stack, decision-makers, and CRM sync.",
+  "version": "1.0.0",
+  "websiteUrl": "https://grey.app",
+  "repository": {
+    "url": "https://github.com/greyhq/plugins",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/greyhq/plugins/main/grey/assets/logo.png",
+      "mimeType": "image/png"
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://grey.app/api/mcp"
+    }
+  ]
+}
