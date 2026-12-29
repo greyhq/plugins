@@ -5,14 +5,14 @@
     "email": "support@grey.app"
   },
   "metadata": {
-    "description": "Official Grey plugins for Grok Bot — Norwegian B2B company intelligence, NOK financials, decision-makers, and CRM sync.",
+    "description": "Official Grey plugins for Norwegian company intelligence.",
     "version": "1.0.0"
   },
   "plugins": [
     {
       "name": "grey",
       "source": "./grey",
-      "description": "Search 425,000+ active Norwegian AS and ASA companies by what they sell, inspect filed NOK financials and website tech, find operating decision-makers, reveal verified work contacts, and sync records to HubSpot or Pipedrive."
+      "description": "Search 425,000+ Norwegian companies by what they sell, inspect NOK financials, website tech, and decision-makers, reveal verified work contacts, and sync to your CRM."
     }
   ]
 }

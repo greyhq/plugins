@@ -1,40 +1,30 @@
-# Grey Plugin for Grok Bot
+# Grey Plugin
 
-Connect [Grok Bot](https://grok.com/marketplace) to [Grey](https://grey.app)'s hosted MCP server for Norwegian B2B company intelligence, NOK financials, operating decision-makers, verified work contact reveals, Grey documentation, and HubSpot or Pipedrive sync.
+Search 425,000+ Norwegian companies by what they sell, inspect NOK financials, website tech, and decision-makers, reveal verified work contacts, and sync to your CRM via [Grey](https://grey.app).
 
-## Connect in Grok Bot
+## Setup
 
-Add Grey from the [Grok Plugin Marketplace](https://grok.com/marketplace/plugins), or connect manually in Grok Bot under **Connect apps → Add a custom connector**:
+Install **Grey** from the [Grok Plugin Marketplace](https://grok.com/marketplace/plugins), or connect manually under **Connect apps > Add a custom connector** (Remote HTTPS):
 
-- **Type:** Remote HTTPS (Streamable HTTP)
 - **Server URL:** `https://grey.app/api/mcp`
-- **Authentication:** Browser OAuth 2.1 + PKCE (no API key needed)
+- **Auth:** Browser OAuth 2.1 + PKCE (no API key)
 
-Sign in with your Grey account and approve access for your organization.
+## Contents
 
-## What's Included
-
-- **MCP server (`grey`)** — connects to `https://grey.app/api/mcp` over Streamable HTTP with OAuth 2.1 + PKCE and Client ID Metadata Documents (CIMD).
-- **Skill (`norwegian-company-intelligence`)** — tool routing, NOK financial unit accuracy, AS/ASA coverage limits, and guardrails for billable contact reveals and CRM writes.
+- `mcp.json`: Connects to `https://grey.app/api/mcp` over Streamable HTTP.
+- `skills/norwegian-company-intelligence/SKILL.md`: Tool routing, NOK financial unit rules, AS/ASA coverage limits, and confirmation rules for contact reveals and CRM writes.
 
 ## Requirements
 
-- A [Grey](https://grey.app) organization with an active subscription or 7-day free trial.
-- CRM sync tools require a Pro or Max plan, a connected HubSpot or Pipedrive integration, and a user mapping in Grey Sync settings.
+- Active [Grey](https://grey.app) subscription or 7-day free trial.
+- CRM sync requires a Pro or Max plan, a connected CRM integration, and a user mapping in Grey Sync settings.
 
-## Network & Authentication Disclosure
+## Network and Auth
 
-This plugin runs no local code, hooks, or shell scripts. It connects only to Grey's hosted endpoints:
+This plugin contains no local scripts or hooks. It only connects to `https://grey.app/api/mcp` and `https://grey.app/api/auth/*` using OAuth 2.1 + PKCE.
 
-- `https://grey.app/api/mcp` — Streamable HTTP MCP server
-- `https://grey.app/.well-known/oauth-protected-resource/api/mcp` — OAuth protected resource metadata
-- `https://grey.app/api/auth/*` — OAuth 2.1 authorization and token endpoints
+## Links
 
-Authentication uses browser-based OAuth 2.1 with PKCE. No API keys or secrets are stored in this plugin.
-
-## Documentation & Support
-
-- Setup guide: [docs.grey.app/guides/mcp-setup](https://docs.grey.app/guides/mcp-setup)
-- Support: [support@grey.app](mailto:support@grey.app)
-- Terms: [grey.app/terms](https://grey.app/terms)
-- Privacy: [grey.app/privacy](https://grey.app/privacy)
+- [MCP setup docs](https://docs.grey.app/guides/mcp-setup)
+- [support@grey.app](mailto:support@grey.app)
+- [Terms](https://grey.app/terms) | [Privacy](https://grey.app/privacy)

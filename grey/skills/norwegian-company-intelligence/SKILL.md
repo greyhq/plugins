@@ -1,6 +1,6 @@
 ---
 name: norwegian-company-intelligence
-description: Research Norwegian AS and ASA companies, build prospect shortlists, find operating decision-makers, inspect NOK financials and website technology, reveal verified work contacts when explicitly asked, and sync selected records to HubSpot or Pipedrive using Grey.
+description: Research Norwegian AS and ASA companies, build prospect shortlists, find operating decision-makers, inspect NOK financials and website technology, reveal verified work contacts when explicitly asked, and sync selected records to your connected CRM using Grey.
 ---
 
 # Grey Norwegian Company Intelligence
@@ -36,4 +36,4 @@ Use the `grey` MCP server for Norwegian B2B company research, prospecting, decis
 ## Billable and Write Guardrails
 
 - **Contact reveals (`person_reveal_contact`):** This is a billable workspace operation. Never call it proactively or in bulk without explicit confirmation from the user. Call it only when the user explicitly asks for email and/or phone details, and set `includeEmail` and/or `includePhone` strictly to what they requested.
-- **CRM writes (`crm_sync_company`, `crm_sync_person`):** Available only on Pro and Max organizations with `mcp:crm_write`. Never sync records automatically. Call `crm_destinations` first if you do not already know which CRM provider (HubSpot or Pipedrive) is ready, and call `crm_sync_company` or `crm_sync_person` only after an explicit request to send, add, or sync specific records.
+- **CRM writes (`crm_sync_company`, `crm_sync_person`):** Available only on Pro and Max organizations with `mcp:crm_write`. Never sync records automatically. Call `crm_destinations` first if you do not already know which CRM provider is ready, and call `crm_sync_company` or `crm_sync_person` only after an explicit request to send, add, or sync specific records.

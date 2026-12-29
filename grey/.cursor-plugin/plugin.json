@@ -2,7 +2,7 @@
   "name": "grey",
   "displayName": "Grey",
   "version": "1.0.0",
-  "description": "Search 425,000+ active Norwegian AS and ASA companies by what they sell, review filed NOK financials and website tech, find operating decision-makers, reveal verified work contacts, and sync records to HubSpot or Pipedrive.",
+  "description": "Search 425,000+ Norwegian companies by what they sell, inspect NOK financials, website tech, and decision-makers, reveal verified work contacts, and sync to your CRM.",
   "author": {
     "name": "Grey Intelligence AS",
     "email": "support@grey.app",
@@ -20,8 +20,7 @@
     "brreg",
     "financials",
     "sales",
-    "hubspot",
-    "pipedrive",
+    "crm",
     "mcp"
   ],
   "logo": "assets/logo.png",
